@@ -393,16 +393,4 @@ failures the bot diagnoses / fixes via PR — the PRs *are* the demo).
   confidence + sandbox tests passing before a PR is opened; flaky-test
   detection across run history; metrics over time.
 
-## Resume bullet (use only after it works end to end — no invented metrics)
 
-> Built a CI/CD failure triager + auto-fix PR bot (Python, FastAPI):
-> a copy-paste GitHub Actions YAML reports failures to the bot, which
-> redacts and classifies the error, auto-fixes small lint/compile/
-> dependency/config failures as a human-merged PR opened by the
-> workflow's temporary token (no personal token), and sends English
-> Telegram diagnoses for coding errors; includes metrics, dashboard,
-> CLI and a pytest suite.
-
-Add measured numbers (test count, categories, sample scenarios passed)
-only from actual runs. See `PLAN.md` for the design decisions in plain
-language.
