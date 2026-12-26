@@ -1,0 +1,6 @@
+2026-12-24T10:01:01.0000000Z Run python -m app.worker
+2026-12-24T10:01:02.0000000Z Traceback (most recent call last):
+2026-12-24T10:01:02.0000000Z   File "app/worker.py", line 9, in <module>
+2026-12-24T10:01:02.0000000Z     print(os.environ["HOME"])
+2026-12-24T10:01:02.0000000Z NameError: name 'os' is not defined
+2026-12-24T10:01:02.0000000Z ##[error]Process completed with exit code 1.

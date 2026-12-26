@@ -1,0 +1,4 @@
+2026-12-24T10:03:01.0000000Z Run pip install -r requirements.txt
+2026-12-24T10:03:04.0000000Z ERROR: Could not find a version that satisfies the requirement fastapi==99.0.0 (from versions: 0.1.0, 0.115.0)
+2026-12-24T10:03:04.0000000Z ERROR: No matching distribution found for fastapi==99.0.0
+2026-12-24T10:03:04.0000000Z ##[error]Process completed with exit code 1.

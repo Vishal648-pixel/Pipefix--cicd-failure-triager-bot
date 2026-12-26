@@ -1,0 +1,4 @@
+2026-12-24T10:02:01.0000000Z Run pytest -q
+2026-12-24T10:02:05.0000000Z FAILED tests/test_billing.py::test_discount_applies - AssertionError: assert 90 == 80
+2026-12-24T10:02:05.0000000Z =========================== 1 failed, 41 passed in 3.21s ===========================
+2026-12-24T10:02:05.0000000Z ##[error]Process completed with exit code 1.

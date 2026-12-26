@@ -1,0 +1,4 @@
+2026-12-24T10:05:01.0000000Z Run npm ci
+2026-12-24T10:05:31.0000000Z npm ERR! network request to https://registry.npmjs.org/react failed, reason: connect ETIMEDOUT 104.16.0.1:443
+2026-12-24T10:05:31.0000000Z npm ERR! network This is a problem related to network connectivity.
+2026-12-24T10:05:31.0000000Z ##[error]Process completed with exit code 1.

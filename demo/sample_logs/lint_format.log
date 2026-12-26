@@ -1,0 +1,5 @@
+2026-12-24T10:00:01.0000000Z Run ruff check .
+2026-12-24T10:00:02.0000000Z app/main.py:3:8: F401 `os` imported but unused
+2026-12-24T10:00:02.0000000Z app/main.py:14:89: E501 line too long (102 > 88 characters)
+2026-12-24T10:00:02.0000000Z Found 2 errors.
+2026-12-24T10:00:02.0000000Z ##[error]Process completed with exit code 1.

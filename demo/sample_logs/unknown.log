@@ -1,0 +1,3 @@
+2026-12-24T10:06:01.0000000Z Run ./scripts/mystery.sh
+2026-12-24T10:06:03.0000000Z Something unusual happened in step 7
+2026-12-24T10:06:03.0000000Z ##[error]Process completed with exit code 42.

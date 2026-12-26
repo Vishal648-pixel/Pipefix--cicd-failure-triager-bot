@@ -1,0 +1,4 @@
+2026-12-24T10:04:01.0000000Z Run actions/setup-python@v5
+2026-12-24T10:04:02.0000000Z ##[error]Unknown key 'pythn-version' in .github/workflows/ci.yml - did you mean 'python-version'?
+2026-12-24T10:04:02.0000000Z Error: Invalid workflow file: .github/workflows/ci.yml
+2026-12-24T10:04:02.0000000Z ##[error]Process completed with exit code 1.

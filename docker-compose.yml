@@ -1,0 +1,12 @@
+services:
+  triager:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - triager-data:/srv/app/data
+    restart: unless-stopped
+volumes:
+  triager-data:
